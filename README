@@ -1,0 +1,19 @@
+A simple and interactive Password Strength Checker 
+built with vanilla JavaScript. This project evaluates 
+password strength in real time and helps users create more secure passwords by 
+providing instant feedback.
+Real-time password strength evaluation
+
+Visual strength indicator: Weak / Medium / Strong
+
+Validation based on:
+
+Password length
+
+Uppercase and lowercase letters
+
+Numbers
+
+Special characters
+
+Clean and beginner-friendly UI
